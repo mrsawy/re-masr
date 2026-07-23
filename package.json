@@ -1,0 +1,18 @@
+{
+  "name": "re-masr",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "web": "pnpm --filter web",
+    "mobile": "pnpm --filter mobile",
+    "server": "pnpm --filter server",
+    "dev:web": "pnpm --filter web dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "dev:server": "pnpm --filter server start:dev",
+    "build": "pnpm -r build"
+  }
+}
